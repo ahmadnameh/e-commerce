@@ -23,12 +23,12 @@ function App() {
 
   const addToCart = (product) => {
     setcartItem(prevCartItems => {
-      const productExists = prevCartItems.find((item) => item.id == product.id);
+      const productExists = prevCartItems.find((item) => item.id === product.id);
       let newCartItems;
       
       if(productExists) {
         newCartItems = prevCartItems.map((item) => 
-          (item.id == product.id ? 
+          (item.id === product.id ? 
             { ...productExists, qty: productExists.qty + 1 } : item));
       } else {
         newCartItems = [...prevCartItems, { ...product, qty: 1 }];
@@ -40,14 +40,14 @@ function App() {
   
   const decreaseQty = (product) => {
     setcartItem(prevCartItems => {
-      const productExists = prevCartItems.find((item) => item.id == product.id);
+      const productExists = prevCartItems.find((item) => item.id === product.id);
       let newCartItems;
       
-      if(productExists.qty == 1) {
-        newCartItems = prevCartItems.filter((item) => item.id != product.id);
+      if(productExists.qty === 1) {
+        newCartItems = prevCartItems.filter((item) => item.id !== product.id);
       } else {
         newCartItems = prevCartItems.map((item) => 
-          (item.id == product.id ? 
+          (item.id === product.id ? 
             {...productExists, qty: productExists.qty - 1} : item));
       }
       localStorage.setItem('cart', JSON.stringify(newCartItems));

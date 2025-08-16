@@ -7,7 +7,7 @@ import { CartContext } from '../../App';
 
 const OffersCard = (props) => {
 
-  const { cardItem , addToCart , decreaseQty } = useContext(CartContext);
+  const { addToCart } = useContext(CartContext);
 
   return (
     <div className='product'>

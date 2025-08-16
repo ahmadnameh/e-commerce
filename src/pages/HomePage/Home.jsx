@@ -1,4 +1,4 @@
-import { React , useContext }from 'react'
+import React from 'react'
 import MainContent from '../../Componnents/mainContent/MainContent';
 import FlashDeals from '../../Componnents/flashDeals/FlashDeals';
 import TopCategories from '../../Componnents/top/TopCategories';

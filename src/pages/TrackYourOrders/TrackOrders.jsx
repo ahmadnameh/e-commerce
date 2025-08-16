@@ -9,7 +9,7 @@ const TrackOrders = () => {
     <section className='cart-items'>
         <div className='container d_flex'>
           <div className='cart-details orderStateItem'>
-            {MyOrderStateData.length == 0 && <h1 className='no-items product'>No Items are add in Cart</h1>}
+            {MyOrderStateData.length === 0 && <h1 className='no-items product'>No Items are add in Cart</h1>}
             
             {MyOrderStateData.map((item, index) => {
               const productQty = item.price * item.qty
@@ -28,20 +28,20 @@ const TrackOrders = () => {
                   <div className='c_flex orderState'>
 
                     <div 
-                      className={item.state =="orderPlaced" || item.state =="inTransit" || item.state =="completed" ? 'stateOn' :''}
+                      className={item.state ==="orderPlaced" || item.state ==="inTransit" || item.state ==="completed" ? 'stateOn' :''}
                     >
                       <div><FaShoppingBasket /></div>
                       Order Placed
                     </div>
 
                     <div 
-                      className={item.state =="inTransit" || item.state =="completed" ? 'stateOn' :''}
+                      className={item.state ==="inTransit" || item.state ==="completed" ? 'stateOn' :''}
                     >
                       <div><FaLuggageCart /></div>
                       in Transit
                     </div>
 
-                    <div className={item.state =="completed" ? 'stateOn' :''}>
+                    <div className={item.state ==="completed" ? 'stateOn' :''}>
                       <div><GrCompliance /></div>
                       Completed
                     </div>

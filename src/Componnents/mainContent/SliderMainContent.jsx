@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React from 'react'
 import mainContentSlideData from '../../DB/mainContentSlideData';
 import Slider from "react-slick";
 import "./mainContentStyle.css";

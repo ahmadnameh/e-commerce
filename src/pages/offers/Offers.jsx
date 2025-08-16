@@ -9,7 +9,7 @@ import { BsFillCaretLeftFill , BsFillCaretRightFill } from "react-icons/bs"
 const Offers = () => {
 
   function SampleNextArrow(props) {
-    const { className, style, onClick } = props;
+    const { onClick } = props;
     return (
       <div
         className="rightArrow"
@@ -21,7 +21,7 @@ const Offers = () => {
   }
   
   function SamplePrevArrow(props) {
-    const { className, style, onClick } = props;
+    const { onClick } = props;
     return (
       <div
         className="leftArrow"
@@ -84,10 +84,10 @@ const Offers = () => {
       <div className='heading-left offerTitle'>
         <BiSolidOffer />
         <h2>Beauty OFFERS :</h2>
-      </div>
+      </div>s
       <Slider {...settings}>
             
-        {OffersData. beautyItems.map((item,index)=> {
+        {OffersData.beautyItems.map((item,index)=> {
           return(
             <OffersCard product={item} key={index}/>
           )

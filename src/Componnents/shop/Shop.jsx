@@ -7,7 +7,7 @@ import { CartContext } from '../../App';
 
 const Shop = ({ shopItems }) => {
 
-  const {cartItem ,addToCart , decreaseQty} = useContext(CartContext)
+  const {addToCart} = useContext(CartContext)
 
   return (
     <>

@@ -1,13 +1,11 @@
-import { React , useContext } from "react";
+import React from "react";
 import SliderMainContent from "./SliderMainContent";
-import { CartContext } from "../../App";
 import img from "../../assets/Uwtitled-removebg-preview.png"
 import { GiShirtButton } from "react-icons/gi";
 
 
 const MainContent = () => {
 
-  const {cardItem , addToCart , decreaseQty } = useContext(CartContext)
   return (
     <>
       <section className="home">
@@ -18,8 +16,8 @@ const MainContent = () => {
               Trending Now – Upgrade Your Wardrobe!!<br/>
               Rated 5/5 by Thousands of Happy Customers
             </p>
-            <img src={img}/>
-            <img src={img}/>
+            <img src={img} alt="pic"/>
+            <img src={img} alt="pic"/>
             <GiShirtButton />
           </div>
           <SliderMainContent />

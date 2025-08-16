@@ -7,7 +7,7 @@ import { CartContext } from "../../App";
 
 const Search = () => {
 
-  const{ cartItem , addToCart , decreaseQty } = useContext(CartContext)
+  const{ cartItem } = useContext(CartContext)
   
   window.addEventListener("scroll",function(){
     const search = document.querySelector(".search");

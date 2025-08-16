@@ -37,7 +37,7 @@ const Annu = () => {
             </ul>
           </div>
           <div className='img' >
-            <img src='./images/21726902_6509982.png'/>
+            <img src='./images/21726902_6509982.png' alt="pic"/>
           </div>
         </div>
       </section>

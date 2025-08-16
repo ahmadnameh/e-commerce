@@ -5,7 +5,7 @@ import { CartContext } from '../../App';
 
 const FlashDeals = ({ productItems }) => {
 
-  const {cartItem ,addToCart ,decreaseQty} = useContext(CartContext)
+  const {addToCart} = useContext(CartContext)
   return (
     <section className='flash background'>
       <div className='container'>
