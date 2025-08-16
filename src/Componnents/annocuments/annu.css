@@ -1,0 +1,60 @@
+.annouc > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+.annouc > div > div {
+  height: 350px;
+}
+.annouc > div > div h3 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.annouc > div > div img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.annouc > div > div ul li {
+  margin: 35px 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 18px;
+  color: rgb(99, 99, 99);
+}
+.annouc > div > div h3 span {
+  position: relative;
+}
+.annouc > div > div h3 span::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -20px;
+  background-color: var(--first-color);
+  border-radius: 50%;
+  width: 3px;
+  height: 3px;
+  animation: f 5s infinite ;
+  transform-origin: -20px;
+}
+@keyframes f {
+  10% {
+    width: 1.5px;
+    height: 1.5px;
+  }
+  40% {
+    width: 10px;
+    height: 10px;
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.annouc > div > div ul li svg ,
+.annouc > div > div h3 svg {
+  color: var(--first-color);
+}

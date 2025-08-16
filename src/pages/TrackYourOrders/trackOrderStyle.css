@@ -1,0 +1,86 @@
+.orderState{
+  width: 100%;
+  flex-wrap: wrap;
+}
+@media (min-width : 768px) {
+  .orderState{
+    width: 400px;
+  }
+}
+@media (min-width : 992px) {
+  .orderState{
+    width: 600px;
+  }
+}
+.orderState svg {
+  font-size: 50px;
+  background-color: rgb(235, 235, 235);
+  color: rgb(248, 248, 248);
+  border-radius: 50%;
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+}
+.orderState >div.stateOn:nth-of-type(1)>div svg {
+  background-color: #66c0b7;
+}
+.orderState >div.stateOn:nth-of-type(2)>div svg {
+  background-color: #ffc300;
+}
+.orderState >div.stateOn:nth-of-type(3)>div svg {
+  background-color: #07b407;
+}
+.orderState > div > div{
+  position: relative;
+  width: 55px;
+  height: 55px;
+  margin: auto;
+}
+.orderState >div:nth-of-type(2)>div::after,
+.orderState >div:nth-of-type(3)>div::after  {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 4px;
+  background-color: rgb(219, 219, 219);
+  z-index: -1;
+}
+@media (min-width : 600px) {
+  .orderState >div:nth-of-type(2)>div::after,
+.orderState >div:nth-of-type(3)>div::after {
+    width: 115px;
+  }
+}
+@media (min-width : 900px) {
+  .orderState >div:nth-of-type(2)>div::after,
+.orderState >div:nth-of-type(3)>div::after {
+    width: 200px;
+  }
+}
+.orderState >div.stateOn:nth-of-type(2)>div::after {
+  background-image: linear-gradient(to right,#66c0b7,#ffc300);
+}
+.orderState >div.stateOn:nth-of-type(3)>div::after {
+  background-image: linear-gradient(to right,#ffc300,#07b407);
+}
+.orderState >div >div::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 80%;
+  height: 80%;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+.orderStateItem {
+  width: 90% !important;
+  margin: 0 auto;
+}
+.orderStateItem > div {
+  flex-wrap: wrap;
+}

@@ -1,0 +1,279 @@
+:root {
+  --first-color: #e94560;
+  --secondary-color: #1d2a35;
+  --third-color: #1d242a;
+}
+.dark-mode {
+  background-color: #1d2a35;
+  color: white;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: poppins;
+  src: url("./assets/Poppins\ font/Poppins-Regular.ttf");
+}
+body {
+  font-family: poppins;
+}
+.background {
+  background-color: #f6f9fc;
+  padding: 50px 0;
+}
+.dark-mode .background {
+  background-color: #1d242a;
+}
+.container {
+  max-width: 90%;
+  margin: auto;
+}
+.d_flex {
+  display: flex;
+  justify-content: space-between;
+}
+.c_flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.f_flex {
+  display: flex;
+}
+a {
+  text-decoration: none;
+  color: #000;
+}
+li {
+  list-style-type: none;
+}
+.uppercase {
+  text-transform: uppercase;
+}
+.capitalize {
+  text-transform: capitalize;
+}
+.RText {
+  text-align: right;
+}
+input , button {
+  border: none;
+  outline: none;
+  background-color: none;
+}
+.row {
+  width: 50%;
+}
+.icon-circle {
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  color: #000;
+  background-color: #f3f5f9;
+  margin-left: 20px;
+  text-align: center;
+  border-radius: 50%;
+}
+.boxShadow {
+  box-shadow: rgb(43 52 59 / 10%) 0 4px 16px;
+}
+
+.discount {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--first-color);
+  padding: 3px 10px;
+  font-size: 12px;
+  border-radius: 50px;
+  color: #fff;
+  margin: 10px;
+}
+/*Categories */
+.contentWidth {
+  width: 77%;
+}
+.category {
+  /* width: 23%; */
+  /* box-shadow: rgb(43 52 69 / 10%) 0 4px 16px; */
+  height: 510px;
+  padding: 15px 0;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+.category img {
+  width: 30px;
+  height: 30px;
+  margin-top: 10px;
+  object-fit: contain;
+}
+.category span {
+  margin: 10px 20px;
+  text-transform: capitalize;
+}
+.category .box {
+  transition: 0.5s;
+  padding: 0 20px; 
+  cursor: pointer;
+}
+.category .box:hover {
+  background-color: #ffe1ef;
+  transform: scaleX(1.1);
+}
+
+/* category */
+
+.btn-primary {
+  background-color: var(--first-color);
+  padding: 13px 40px;
+  font-weight: bold;
+  color: #fff;
+  border-radius: 5px;
+}
+.top {
+  margin-top: 80px;
+}
+.mtop {
+  margin-top: 40px;
+}
+
+.heading svg {
+  color: var(--first-color);
+  margin: 0 10px;
+}
+
+
+/* product */
+.product {
+  background-color: #fff;
+  padding: 20px;
+  position: relative;
+  border-radius: 8px;
+  box-shadow: rgb(3 0 71 / 9%) 0px 1px 3px;
+  margin: 10px;
+  transition: 0.5s;
+}
+.dark-mode .product {
+  background-color: #291d2a;
+  box-shadow: 0 0 5px white;
+}
+.product h3 {
+  font-weight: 400;
+  font-size: 17px;
+}
+.product .rate svg {
+  font-size: 15px;
+  color: #ffcd4e;
+  margin: 5px 5px 5px 0;
+}
+.product .price {
+  display: flex;
+  justify-content: space-between;
+  color: var(--first-color);
+}
+.product button {
+  background: none;
+  font-size: 20px;
+  color: var(--first-color);
+  border: 1px solid rgb(3 0 71 / 9%);
+  width: 35px;
+  height: 35px;
+  border-radius: 5px;
+  transition: 0.5s;
+  line-height: 1.9;
+}
+.product button:hover {
+  background-color: var(--first-color);
+  cursor: pointer;
+  color: #fff;
+}
+.product .product-like {
+  position: absolute;
+  top: 20px;
+  right: 0;
+  margin: 10px;
+  opacity: 0;
+  transition: 0.5s;
+}
+.product-like label {
+  background-color: var(--secondary-color);
+  padding: 1px 10px;
+  font-size: 12px;
+  color: #fff;
+  border-radius: 50px;
+}
+.product-like svg {
+  font-size: 20px;
+  margin: 10px 3px;
+}
+.product:hover .product-like {
+  opacity: 1;
+  cursor: pointer;
+  top: 0;
+} 
+/*product end*/
+.control-btn .next,
+.control-btn .prev {
+  position: absolute;
+  top: 40%;
+  width: 50px;
+  height: 50px;
+  line-height: 6cap;
+  background-color: var(--secondary-color);
+  border-radius: 50%;
+  transition: 0.5s;
+  z-index: 5;
+}
+.control-btn .prev {
+  left: -20px;
+}
+.control-btn .next {
+  right: -20px;
+}
+.control-btn .next svg,
+.control-btn .prev svg {
+  font-size: 20px;
+  transition: 0.5s;
+  color: #fff;
+}
+.control-btn .next:hover,
+.control-btn .prev:hover {
+  background-color: var(--first-color);
+  color: #fff;
+  cursor: pointer;
+}
+
+/*control button*/
+/*haeding*/
+
+.heading .heading-left svg {
+  font-size: 30px;
+  margin: 10px;
+}
+.heading .heading-left h2 {
+  font-size: 25px;
+  margin: 5px;
+}
+.heading .heading-right,
+.heading .heading-right svg {
+  text-align: right;
+  color: grey;
+}
+
+
+.slick-slide img {
+  margin: auto;
+}
+
+.dark-mode .slick-dots li.slick-active button:before {
+  color: white;
+}
+body {
+  transition: 0.35s;
+}
+
+.slick-slider {
+  width: 98%;
+}
